@@ -12,7 +12,7 @@ const products = [
     subtitle: "Une collection de bougies parfumées",
     category: "parfumees",
     categoryLabel: "Bougies parfumées",
-    image: "./images/candles-clean.jpg",
+    image: `${import.meta.env.BASE_URL}images/candles-clean.jpg`,
     imageClass: "image-crop-candles",
     alt: "Trois bougies parfumées ArtMonie dans des pots en verre, avec leurs coffrets",
     story: "Texte éditorial de démonstration — à remplacer par l’histoire validée par ArtMonie. Une création pensée pour accompagner les instants calmes et laisser un souvenir délicat dans la maison.",
@@ -24,7 +24,7 @@ const products = [
     subtitle: "Une création florale personnalisée",
     category: "florales",
     categoryLabel: "Bougies florales",
-    image: "./images/floral-clean.jpg",
+    image: `${import.meta.env.BASE_URL}images/floral-clean.jpg`,
     imageClass: "image-crop-floral",
     alt: "Détail d’une création florale personnalisée, décorée de fleurs et d’un ruban",
     story: "Texte éditorial de démonstration — à remplacer par l’histoire validée par ArtMonie. Les fleurs, les couleurs et les détails deviennent le point de départ d’une attention imaginée pour une occasion qui compte.",
@@ -36,7 +36,7 @@ const products = [
     subtitle: "Coffrets pour mariages et cérémonies",
     category: "ceremonies",
     categoryLabel: "Mariages & cérémonies",
-    image: "./images/favors-clean.jpg",
+    image: `${import.meta.env.BASE_URL}images/favors-clean.jpg`,
     imageClass: "image-crop-coffrets",
     alt: "Coffrets individuels préparés pour des cadeaux de cérémonie",
     story: "Texte éditorial de démonstration — à remplacer par l’histoire validée par ArtMonie. Un petit format peut porter un prénom, une date ou quelques mots, pour prolonger l’émotion d’un jour partagé.",
@@ -48,7 +48,7 @@ const products = [
     subtitle: "Un cadeau imaginé sur mesure",
     category: "cadeaux",
     categoryLabel: "Cadeaux personnalisés",
-    image: "./images/floral-clean.jpg",
+    image: `${import.meta.env.BASE_URL}images/floral-clean.jpg`,
     imageClass: "image-crop-floral",
     alt: "Création personnalisée ArtMonie aux détails floraux délicats",
     story: "Texte éditorial de démonstration — à remplacer par l’histoire validée par ArtMonie. Racontez l’attention que vous souhaitez offrir : cette première idée guidera la création d’une bougie singulière.",
@@ -850,7 +850,7 @@ function App() {
       <main>
         <section className="hero" id="home">
           <div className="hero-image-wrap">
-            <img src="/images/bougies-collection.png" alt="Collection de bougies ArtMonie, mise en scène dans la lumière" />
+            <img src={`${import.meta.env.BASE_URL}images/candles-clean.jpg`} alt="Collection de bougies ArtMonie, mise en scène dans la lumière" />
             <div className="hero-image-shade" />
           </div>
           <div className="hero-content">
